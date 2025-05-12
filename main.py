@@ -9,14 +9,14 @@ import sys
 DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
 
-
+# Método para ordenar la lista de archivos
 def sort_list(items, ascending=True):
     if not isinstance(items, list):
         raise RuntimeError(f"No puede ordenar {type(items)}")
 
     return sorted(items, reverse=(not ascending))
 
-
+# Método para eliminar duplicados
 def remove_duplicates_from_list(items):
     return list(set(items))
 
