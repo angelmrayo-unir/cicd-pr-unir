@@ -9,6 +9,8 @@ import sys
 DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
 
+# Modificación - Actividad: Caso práctico pull requests en GitHub
+print("Hello World! from UNIR")
 
 def sort_list(items, ascending=True):
     if not isinstance(items, list):
