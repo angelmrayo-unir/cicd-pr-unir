@@ -1,6 +1,7 @@
 """
 License: Apache
 Organization: UNIR
+Ejercicio: Eduardo Gil
 """
 
 import os
@@ -32,7 +33,7 @@ if __name__ == "__main__":
         print("El segundo argumento indica si se quieren eliminar duplicados")
         sys.exit(1)
 
-    print(f"Se leerán las palabras del fichero {filename}")
+    print(f"Se leerán las palabras del fichero con nonmbre: {filename}")
     file_path = os.path.join(".", filename)
     if os.path.isfile(file_path):
         word_list = []
