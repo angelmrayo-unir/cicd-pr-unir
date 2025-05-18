@@ -47,3 +47,6 @@ if __name__ == "__main__":
         word_list = remove_duplicates_from_list(word_list)
 
     print(sort_list(word_list))
+    
+    # Modificación realizada como parte del ejercicio de pull request
+    print("¡Hola! Esta es una prueba de fork y pull request de UNIR Actividad 01.")
