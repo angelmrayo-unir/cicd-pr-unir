@@ -1,6 +1,7 @@
 """
 License: Apache
 Organization: UNIR
+Alumno: Jorge Roberto Olivares Calderon
 """
 
 import os
@@ -8,7 +9,6 @@ import sys
 
 DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
-
 
 def sort_list(items, ascending=True):
     if not isinstance(items, list):
