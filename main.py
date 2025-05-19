@@ -9,6 +9,8 @@ import sys
 DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
 
+print("Hola, soy Aracely, la asistente de Python")
+print("Voy a ordenar una lista de palabras")
 
 def sort_list(items, ascending=True):
     if not isinstance(items, list):
