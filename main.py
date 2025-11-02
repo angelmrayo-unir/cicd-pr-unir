@@ -1,6 +1,14 @@
 """
 License: Apache
 Organization: UNIR
+
+**** ESTA SECCIÓN DE COMENTARIOS ES PARA GENERAR CAMBIOS EN EL ARCHIVO EN MI RAMA EJERCICIO. ****
+Autor: Josue Leon Canto.
+Universidad: UNIR.
+Maestría: MAESTRÍA EN DESARROLLO Y OPERACIONES DE SOFTWARE (DEVOPS).
+Materia: Entornos Integración y Entrega Continua.
+Actividad 1: Pull Request en GitHub.
+
 """
 
 import os
