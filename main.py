@@ -43,7 +43,7 @@ if __name__ == "__main__":
         print(f"El fichero {filename} no existe")
         word_list = ["ravenclaw", "gryffindor", "slytherin", "hufflepuff"]
 
-    if remove_duplicates:
+    if remove_duplicates == False:
         word_list = remove_duplicates_from_list(word_list)
 
     print(sort_list(word_list))
