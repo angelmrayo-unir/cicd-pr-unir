@@ -7,7 +7,7 @@ import os
 import sys
 
 DEFAULT_FILENAME = "words.txt"
-DEFAULT_DUPLICATES = False
+DEFAULT_DUPLICATES = True
 
 
 def sort_list(items, ascending=True):
@@ -22,7 +22,7 @@ def remove_duplicates_from_list(items):
 
 
 if __name__ == "__main__":
-    filename = DEFAULT_FILENAME
+    filename = input("Ingresa la ruta del archivo")
     remove_duplicates = DEFAULT_DUPLICATES
     if len(sys.argv) == 3:
         filename = sys.argv[1]
