@@ -18,7 +18,13 @@ def sort_list(items, ascending=True):
 
 
 def remove_duplicates_from_list(items):
-    return list(set(items))
+    seen = set()
+    unique_items = []
+    for item in items:
+        if item not in seen:
+            seen.add(item)
+            unique_items.append(item)
+    return unique_items
 
 
 if __name__ == "__main__":
@@ -35,10 +41,8 @@ if __name__ == "__main__":
     print(f"Se leerán las palabras del fichero {filename}")
     file_path = os.path.join(".", filename)
     if os.path.isfile(file_path):
-        word_list = []
         with open(file_path, "r") as file:
-            for line in file:
-                word_list.append(line.strip())
+            word_list = [line.strip() for line in file]
     else:
         print(f"El fichero {filename} no existe")
         word_list = ["ravenclaw", "gryffindor", "slytherin", "hufflepuff"]
