@@ -21,6 +21,27 @@ def remove_duplicates_from_list(items):
     return list(set(items))
 
 
+def count_words(items):
+    """
+    Función que cuenta el número total de palabras en la lista
+    """
+    return len(items)
+
+
+def get_word_statistics(items):
+    """
+    Función que proporciona estadísticas sobre las palabras
+    """
+    total_words = len(items)
+    unique_words = len(set(items))
+    avg_length = sum(len(word) for word in items) / total_words if total_words > 0 else 0
+    return {
+        "total_palabras": total_words,
+        "palabras_unicas": unique_words,
+        "longitud_promedio": round(avg_length, 2)
+    }
+
+
 if __name__ == "__main__":
     filename = DEFAULT_FILENAME
     remove_duplicates = DEFAULT_DUPLICATES
@@ -46,4 +67,12 @@ if __name__ == "__main__":
     if remove_duplicates:
         word_list = remove_duplicates_from_list(word_list)
 
-    print(sort_list(word_list))
+    sorted_words = sort_list(word_list)
+    print(sorted_words)
+
+    # Mostrar estadísticas de las palabras
+    stats = get_word_statistics(word_list)
+    print(f"\nEstadísticas:")
+    print(f"Total de palabras: {stats['total_palabras']}")
+    print(f"Palabras únicas: {stats['palabras_unicas']}")
+    print(f"Longitud promedio: {stats['longitud_promedio']} caracteres")
