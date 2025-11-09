@@ -1,6 +1,7 @@
 """
 License: Apache
 Organization: UNIR
+Developer: Giovanni de la Vega
 """
 
 import os
@@ -19,6 +20,9 @@ def sort_list(items, ascending=True):
 
 def remove_duplicates_from_list(items):
     return list(set(items))
+
+def to_uppercase (items):
+    return [word.upper() for word in items]
 
 
 if __name__ == "__main__":
@@ -47,3 +51,4 @@ if __name__ == "__main__":
         word_list = remove_duplicates_from_list(word_list)
 
     print(sort_list(word_list))
+    print(to_uppercase(sort_list(word_list)))
