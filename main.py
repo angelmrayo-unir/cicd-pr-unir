@@ -22,6 +22,7 @@ def remove_duplicates_from_list(items):
 
 
 if __name__ == "__main__":
+    print("Hello World")
     filename = DEFAULT_FILENAME
     remove_duplicates = DEFAULT_DUPLICATES
     if len(sys.argv) == 3:
