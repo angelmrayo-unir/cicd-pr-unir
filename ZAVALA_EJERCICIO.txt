@@ -1,0 +1,13 @@
+Ejercicio Pull Request - Jose Mario Zavala
+Noviembre 2025 - UNIR
+
+Este archivo fue creado como parte del ejercicio practico 
+de fork y pull request en GitHub.
+
+Cambios realizados:
+1. Fork del repositorio original
+2. Clonacion local
+3. Creacion de rama 'ejercicio'
+4. Adicion de este archivo
+5. Commit y push
+6. Pull request al repositorio principal
