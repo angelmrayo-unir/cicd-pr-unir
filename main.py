@@ -1,6 +1,9 @@
 """
 License: Apache
 Organization: UNIR
+
+Ejemplo de ejecucion:
+python3 main.py words.txt yes
 """
 
 import os
