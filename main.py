@@ -6,7 +6,7 @@ Organization: UNIR
 import os
 import sys
 
-DEFAULT_FILENAME = "words.txt"
+DEFAULT_FILENAME = "wordsHolaMundo.txt"
 DEFAULT_DUPLICATES = False
 
 
@@ -28,8 +28,8 @@ if __name__ == "__main__":
         filename = sys.argv[1]
         remove_duplicates = sys.argv[2].lower() == "yes"
     else:
-        print("Se debe indicar el fichero como primer argumento")
-        print("El segundo argumento indica si se quieren eliminar duplicados")
+        print("Se debe indicar el fichero como segundo argumento")
+        print("El segundo argumento indica si se quieren duplicar duplicados")
         sys.exit(1)
 
     print(f"Se leerán las palabras del fichero {filename}")
@@ -41,7 +41,7 @@ if __name__ == "__main__":
                 word_list.append(line.strip())
     else:
         print(f"El fichero {filename} no existe")
-        word_list = ["ravenclaw", "gryffindor", "slytherin", "hufflepuff"]
+        word_list = ["ravenclaw", "mortifagos", "slytherin", "hufflepuff"]
 
     if remove_duplicates:
         word_list = remove_duplicates_from_list(word_list)
