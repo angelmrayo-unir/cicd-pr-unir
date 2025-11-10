@@ -16,7 +16,9 @@ def sort_list(items, ascending=True):
 
     return sorted(items, reverse=(not ascending))
 
-
+"""
+Agregando comentario GV Pull Request
+"""
 def remove_duplicates_from_list(items):
     return list(set(items))
 
