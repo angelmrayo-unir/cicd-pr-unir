@@ -1,3 +1,5 @@
+# Este repositorio ha sido modificado por Christian Orrala del grupo 3031 de la Maestria en Operaciones y Desarrollo.
+
 # Repo para EIEC - DevOps - UNIR cambiado
 
 Este repositorio nos servirá para demostrar el uso de Git en la asignatura de EIEC y muchas cosas mas.
