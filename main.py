@@ -1,6 +1,8 @@
 """
 License: Apache
 Organization: UNIR
+
+Script que ordena listas de palabras y permite eliminar duplicados.
 """
 
 import os
@@ -15,7 +17,6 @@ def sort_list(items, ascending=True):
         raise RuntimeError(f"No puede ordenar {type(items)}")
 
     return sorted(items, reverse=(not ascending))
-
 
 def remove_duplicates_from_list(items):
     return list(set(items))
