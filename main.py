@@ -12,7 +12,7 @@ DEFAULT_DUPLICATES = False
 
 def sort_list(items, ascending=True):
     if not isinstance(items, list):
-        raise RuntimeError(f"No puede ordenar {type(items)}")
+        raise RuntimeError(f"El parámetro items debe ser una lista y se ha recibido {type(items)}")
 
     return sorted(items, reverse=(not ascending))
 
