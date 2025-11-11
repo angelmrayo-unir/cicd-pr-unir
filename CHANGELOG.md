@@ -1,0 +1,1 @@
+# Se especificará los cambios realizados para controles de cambios
