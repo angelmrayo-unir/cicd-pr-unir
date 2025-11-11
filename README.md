@@ -1,5 +1,10 @@
 # Repo para EIEC - DevOps - UNIR cambiado
 
+## Mi Contribución
+- Realizado por: RAFAEL OCTAVIANO JULIO
+- Fecha: $(date)
+- Mejora: Actividad: Caso práctico pull requests en GitHub
+
 Este repositorio nos servirá para demostrar el uso de Git en la asignatura de EIEC y muchas cosas mas.
 
 ---
