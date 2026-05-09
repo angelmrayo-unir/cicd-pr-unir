@@ -1,6 +1,8 @@
 """
 License: Apache
 Organization: UNIR
+Fork-Contributor: Hugo Fernando Sánchez Juárez
+Description: Este programa lee un fichero de texto con palabras, las ordena alfabéticamente y las muestra por pantalla. El programa acepta dos argumentos: el nombre del fichero y un indicador de si se deben eliminar los duplicados (yes/no). Si el fichero no existe, se utilizará una lista de palabras predeterminada.
 """
 
 import os
