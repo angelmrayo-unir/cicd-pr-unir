@@ -1,0 +1,10 @@
+zebra
+apple
+manzana
+banana
+apple
+cherry
+dragon
+banana
+xylophone
+avocado
