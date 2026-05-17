@@ -9,6 +9,7 @@ import sys
 DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
 
+print("Inicializando programa...")
 
 def sort_list(items, ascending=True):
     if not isinstance(items, list):
@@ -47,3 +48,5 @@ if __name__ == "__main__":
         word_list = remove_duplicates_from_list(word_list)
 
     print(sort_list(word_list))
+
+print("Programa finalizado...")
