@@ -1,0 +1,4 @@
+ENV=development
+DEBUG=true
+VERSION=1.1
+STATUS=testing
