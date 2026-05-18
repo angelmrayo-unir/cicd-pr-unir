@@ -1,0 +1,15 @@
+pipeline 
+Continuous Delivery
+Continuous Integration
+Continuous Delivery 
+Idempotency
+Continuous Deployment 
+Build artifact 
+pipeline
+Orchestration
+Idempotency 
+Rollback
+Blue-green deployment
+Feature flag
+GitOps
+
