@@ -46,4 +46,9 @@ if __name__ == "__main__":
     if remove_duplicates:
         word_list = remove_duplicates_from_list(word_list)
 
+    # ---MODIFICACIÓN TOTAL DE PALABRAS Y CARACTERES---
+    total_caracteres = sum(len(word) for word in word_list)
+    print(f"[INFO] \nTotal de palabras a ordenar: {len(word_list)}")
+    print(f"Total de caracteres en lista:  {total_caracteres}")
+
     print(sort_list(word_list))
