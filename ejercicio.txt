@@ -1,0 +1,5 @@
+//-- ejercicio de comprención de funcionamiento de fork y pull request ---
+
+//alumno: José David Trejo Figueroa.
+
+
