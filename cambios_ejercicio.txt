@@ -1,0 +1,4 @@
+Este archivo fue creado como parte del ejercicio de pull requests.
+Autor: Erick Campos
+Fecha: 05/23/2026
+Descripción: Se añade este archivo para simular una contribución al repositorio original mediante fork y pull request.
