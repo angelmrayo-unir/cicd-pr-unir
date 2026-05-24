@@ -4,7 +4,7 @@ Este repositorio nos servirá para demostrar el uso de Git en la asignatura de E
 
 ---
 
-Los comandos del Makefile funcionarán en Linux y MacOS. En caso de usar Windows, necesitarás adaptarlos o ejecutarlos en una máquina virtual Linux.
+Los comandos del Makefile funcionarán en Linux y MacOS. En caso de usar Windows, necesitarás adaptarlos o ejecutarlos usando WSL2 con la distribución que gusten.
 
 ## Ejecución
 
