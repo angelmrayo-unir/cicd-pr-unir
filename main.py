@@ -36,7 +36,8 @@ if __name__ == "__main__":
     file_path = os.path.join(".", filename)
     if os.path.isfile(file_path):
         word_list = []
-        with open(file_path, "r") as file:
+        # CAMBIO: Se añade encoding='utf-8' para asegurar compatibilidad de caracteres
+        with open(file_path, "r", encoding="utf-8") as file:
             for line in file:
                 word_list.append(line.strip())
     else:
