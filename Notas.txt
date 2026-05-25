@@ -1,0 +1,1 @@
+Al momento de crear la rama "ejercicio" se hace desde main, no desde master, la rama que crea actualmente GitHub de forma automática es "main" 
