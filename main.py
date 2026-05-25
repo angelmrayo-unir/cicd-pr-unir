@@ -8,6 +8,7 @@ import sys
 
 DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
+VARIABLE_TYPE_NUMBER = 1
 
 
 def sort_list(items, ascending=True):
