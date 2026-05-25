@@ -6,8 +6,8 @@ Organization: UNIR
 import os
 import sys
 
-DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
+DEFAULT_FILENAME = "words.txt"
 
 
 def sort_list(items, ascending=True):
@@ -30,6 +30,7 @@ if __name__ == "__main__":
     else:
         print("Se debe indicar el fichero como primer argumento")
         print("El segundo argumento indica si se quieren eliminar duplicados")
+        print("Saludos desde la universidad de Unir")
         sys.exit(1)
 
     print(f"Se leerán las palabras del fichero {filename}")
