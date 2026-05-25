@@ -1,0 +1,4 @@
+carro
+pelicula
+silla
+silla
