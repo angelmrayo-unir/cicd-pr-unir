@@ -1,0 +1,6 @@
+Actividad práctica de Git y GitHub
+Alumno: Oscar Augusto Moreno Ortega
+Materia: Entornos de integración y entrega continua
+Profesor: Dr. Rodolfo Rafael Medina Ramírez (MODAM)
+UNIR México
+Usuario GitHub: dark666link
