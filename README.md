@@ -11,3 +11,11 @@ Los comandos del Makefile funcionarán en Linux y MacOS. En caso de usar Windows
 python3 main.py <filename> <dup>
   filename: **ruta** al fichero que contiene la lista de palabras, una por línea
   dup: **yes|no**, yes para eliminar palabras duplicadas, no para mantener la lista
+
+## Modificación de README como parte del ejercicio de la práctica
+
+Modificación de un fichero existente, representando un flujo común de trabajo: la adición de cambios a un
+archivo previamente creado.
+Alumno: Gamaliel Entrambasaguas León
+Grupo: 3040
+Usuario de GitHub: gamalielleon
