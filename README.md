@@ -1,6 +1,6 @@
 # Repo para EIEC - DevOps - UNIR cambiado
 
-Este repositorio nos servirá para demostrar el uso de Git en la asignatura de EIEC y muchas cosas mas.
+Este repositorio nos servirá para demostrar el uso de Git en la asignatura de EIEC y muchas cosas mas. Este es un cambio hecho para el ejercicio de parte de Marlon Guzmán
 
 ---
 
