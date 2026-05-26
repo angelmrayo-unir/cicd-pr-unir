@@ -47,3 +47,13 @@ if __name__ == "__main__":
         word_list = remove_duplicates_from_list(word_list)
 
     print(sort_list(word_list))
+
+def saludar(nombre):
+    """
+    Función que devuelve un saludo personalizado.
+    Esta funcionalidad fue añadida mediante el flujo de fork y pull request.
+    """
+    return f"Hola, Fernando Gálvez Castillo! Bienvenido al proyecto CI/CD de UNIR."
+
+if __name__ == "__main__":
+    print(saludar("Desarrollador"))
