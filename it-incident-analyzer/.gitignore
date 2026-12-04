@@ -1,0 +1,23 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Archivos de pruebas
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Archivos de macOS
+.DS_Store
+
+# Configuraciones sensibles
+.env
+.streamlit/secrets.toml
+
+# Archivos de desarrollo
+.vscode/
+.idea/
