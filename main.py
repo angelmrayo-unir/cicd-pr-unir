@@ -1,6 +1,7 @@
 """
 License: Apache
 Organization: UNIR
+alumno:jesus palma
 """
 
 import os
@@ -20,12 +21,11 @@ def sort_list(items, ascending=True):
 def remove_duplicates_from_list(items):
     return list(set(items))
 
-
-if __name__ == "__main__":
-    filename = DEFAULT_FILENAME
+filename = DEFAULT_FILENAME
     remove_duplicates = DEFAULT_DUPLICATES
-    if len(sys.argv) == 3:
+    if len(sys.argv) >= 2:
         filename = sys.argv[1]
+    if len(sys.argv) >= 3:
         remove_duplicates = sys.argv[2].lower() == "yes"
     else:
         print("Se debe indicar el fichero como primer argumento")
