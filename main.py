@@ -1,7 +1,7 @@
 """
 License: Apache
 Organization: UNIR
-alumno:jesus palma
+alumno:jose de jesus ayala  palma
 """
 
 import os
