@@ -1,0 +1,4 @@
+Archivo agregado para la actividad 1: Caso práctico pull requests en GitHub
+Materia: Entornos de integración y entrega continua
+Unir, Diciembre 06 del 2026.
+Gabriel Crisóstomo Tiscareño.
