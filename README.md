@@ -1,13 +1,34 @@
-# Repo para EIEC - DevOps - UNIR cambiado
+# UNIR DevOps CI/CD Repository
 
-Este repositorio nos servirá para demostrar el uso de Git en la asignatura de EIEC y muchas cosas mas.
+This repository demonstrates basic Git workflows for the CI/CD subject at UNIR.
 
----
+## Requirements
 
-Los comandos del Makefile funcionarán en Linux y MacOS. En caso de usar Windows, necesitarás adaptarlos o ejecutarlos en una máquina virtual Linux.
+- Go 1.x
 
-## Ejecución
+## Run the program
 
-python3 main.py <filename> <dup>
-  filename: **ruta** al fichero que contiene la lista de palabras, una por línea
-  dup: **yes|no**, yes para eliminar palabras duplicadas, no para mantener la lista
+The program accepts a text file containing one word per line and whether duplicate words should be removed:
+
+```bash
+go run main.go <filename> <dup>
+```
+
+Arguments:
+
+- `filename`: name of a text file containing one word per line.
+- `dup`: `yes` to remove duplicate words or `no` to keep duplicates.
+
+Example:
+
+```bash
+go run main.go words.txt yes
+```
+
+If the file does not exist, the program uses its default Hogwarts house names.
+
+## Run the unit tests
+
+```bash
+go test .
+```
