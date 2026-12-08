@@ -14,7 +14,10 @@ def sort_list(items, ascending=True):
     if not isinstance(items, list):
         raise RuntimeError(f"No puede ordenar {type(items)}")
 
-    return sorted(items, reverse=(not ascending))
+    if ascending:
+        return sorted(items, reverse=(ascending))
+    else:
+        return sorted(items, reverse=(not ascending))
 
 
 def remove_duplicates_from_list(items):
