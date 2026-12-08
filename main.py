@@ -14,10 +14,7 @@ def sort_list(items, ascending=True):
     if not isinstance(items, list):
         raise RuntimeError(f"No puede ordenar {type(items)}")
 
-    if ascending:
-        return sorted(items, reverse=(ascending))
-    else:
-        return sorted(items, reverse=(not ascending))
+    return sorted(items, reverse=(not ascending))
 
 
 def remove_duplicates_from_list(items):
@@ -44,7 +41,7 @@ if __name__ == "__main__":
                 word_list.append(line.strip())
     else:
         print(f"El fichero {filename} no existe")
-        word_list = ["ravenclaw", "gryffindor", "slytherin", "hufflepuff"]
+        word_list = ["ravenclaw", "gryffindor", "slytherin", "hufflepuff", "test", "1234"]
 
     if remove_duplicates:
         word_list = remove_duplicates_from_list(word_list)
