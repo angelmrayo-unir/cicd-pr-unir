@@ -1,0 +1,12 @@
+git
+docker
+kubernetes
+jenkins
+terraform
+docker
+ansible
+github
+git
+prometheus
+jenkins
+grafana
