@@ -1,0 +1,10 @@
+pipeline
+commit
+fork
+merge
+despliegue
+pull request
+commit
+rama
+fork
+integracion
