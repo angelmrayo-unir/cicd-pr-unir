@@ -1,0 +1,10 @@
+gryffindor
+slytherin
+hufflepuff
+ravenclaw
+gryffindor
+hogwarts
+slytherin
+dumbledore
+hufflepuff
+mcgonagall
