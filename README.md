@@ -1,3 +1,8 @@
+# Alumno: Eddie Bernal Payan
+Materia: Entornos de Integracion y Entrega Continua
+Grupo: 3055
+Práctica de Pull Requests - UNIR
+
 # Repo para EIEC - DevOps - UNIR cambiado
 
 Este repositorio nos servirá para demostrar el uso de Git en la asignatura de EIEC y muchas cosas mas.
