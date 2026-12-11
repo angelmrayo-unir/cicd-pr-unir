@@ -1,0 +1,7 @@
+kubernetes
+docker
+terraform
+docker
+ansible
+kubernetes
+jenkins
