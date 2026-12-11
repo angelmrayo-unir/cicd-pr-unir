@@ -11,6 +11,7 @@ DEFAULT_DUPLICATES = False
 
 
 def sort_list(items, ascending=True):
+    # La items puede no llegar a ser una lista
     if not isinstance(items, list):
         raise RuntimeError(f"No puede ordenar {type(items)}")
 
