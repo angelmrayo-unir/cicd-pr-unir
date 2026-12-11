@@ -8,6 +8,10 @@ import sys
 
 DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
+# "utf-8-sig" lee UTF-8 con o sin BOM (lo habitual en el Bloc de notas de Windows).
+DEFAULT_ENCODING = "utf-8-sig"
+# Si el fichero está guardado en ANSI (cp1252), se reintenta con esa codificación.
+FALLBACK_ENCODING = "cp1252"
 
 
 def sort_list(items, ascending=True):
@@ -19,6 +23,17 @@ def sort_list(items, ascending=True):
 
 def remove_duplicates_from_list(items):
     return list(set(items))
+
+
+def read_word_list(file_path):
+    for encoding in (DEFAULT_ENCODING, FALLBACK_ENCODING):
+        try:
+            with open(file_path, "r", encoding=encoding) as file:
+                return [line.strip() for line in file]
+        except UnicodeDecodeError:
+            continue
+
+    raise RuntimeError(f"No se pudo leer {file_path}: codificación no soportada")
 
 
 if __name__ == "__main__":
@@ -35,10 +50,7 @@ if __name__ == "__main__":
     print(f"Se leerán las palabras del fichero {filename}")
     file_path = os.path.join(".", filename)
     if os.path.isfile(file_path):
-        word_list = []
-        with open(file_path, "r") as file:
-            for line in file:
-                word_list.append(line.strip())
+        word_list = read_word_list(file_path)
     else:
         print(f"El fichero {filename} no existe")
         word_list = ["ravenclaw", "gryffindor", "slytherin", "hufflepuff"]
