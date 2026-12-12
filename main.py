@@ -20,6 +20,15 @@ def sort_list(items, ascending=True):
 def remove_duplicates_from_list(items):
     return list(set(items))
 
+def filtro_de_longitud(items, min_length):
+    if not isinstance(items, list):
+        raise RuntimeError(f"No puede filtrar {type(items)}")
+
+    if not isinstance(min_length, int) or min_length < 0:
+        raise ValueError("La longitud mínima debe ser un entero positivo")
+
+    return [item for item in items if len(item) >= min_length]
+
 
 if __name__ == "__main__":
     filename = DEFAULT_FILENAME
@@ -47,3 +56,4 @@ if __name__ == "__main__":
         word_list = remove_duplicates_from_list(word_list)
 
     print(sort_list(word_list))
+    print(filtro_de_longitud(word_list, 10))
