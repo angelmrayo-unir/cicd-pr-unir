@@ -21,6 +21,13 @@ def remove_duplicates_from_list(items):
     return list(set(items))
 
 
+def capitalize_words(items):
+    if not isinstance(items, list):
+        raise RuntimeError(f"No puede capitalizar {type(items)}")
+
+    return [word.capitalize() for word in items]
+
+
 if __name__ == "__main__":
     filename = DEFAULT_FILENAME
     remove_duplicates = DEFAULT_DUPLICATES
@@ -46,4 +53,5 @@ if __name__ == "__main__":
     if remove_duplicates:
         word_list = remove_duplicates_from_list(word_list)
 
+    word_list = capitalize_words(word_list)
     print(sort_list(word_list))
