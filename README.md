@@ -11,3 +11,11 @@ Los comandos del Makefile funcionarán en Linux y MacOS. En caso de usar Windows
 python3 main.py <filename> <dup>
   filename: **ruta** al fichero que contiene la lista de palabras, una por línea
   dup: **yes|no**, yes para eliminar palabras duplicadas, no para mantener la lista
+
+
+## Ejemplo de uso
+
+El repositorio incluye `words.txt`, una lista de palabras de ejemplo con duplicados:
+
+    python main.py words.txt yes   # ordena y elimina duplicados
+    python main.py words.txt no    # ordena y conserva duplicados

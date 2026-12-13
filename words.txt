@@ -1,0 +1,10 @@
+pipeline
+commit
+rama
+despliegue
+fork
+commit
+entrega
+pipeline
+integracion
+despliegue
