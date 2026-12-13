@@ -10,6 +10,11 @@ DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
 
 
+def hola_mundo():
+    print("¡Hola Mundo! Mi primera modificación en GitHub.")
+
+
+
 def sort_list(items, ascending=True):
     if not isinstance(items, list):
         raise RuntimeError(f"No puede ordenar {type(items)}")
@@ -22,6 +27,7 @@ def remove_duplicates_from_list(items):
 
 
 if __name__ == "__main__":
+    hola_mundo()
     filename = DEFAULT_FILENAME
     remove_duplicates = DEFAULT_DUPLICATES
     if len(sys.argv) == 3:
