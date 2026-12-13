@@ -11,3 +11,13 @@ Los comandos del Makefile funcionarán en Linux y MacOS. En caso de usar Windows
 python3 main.py <filename> <dup>
   filename: **ruta** al fichero que contiene la lista de palabras, una por línea
   dup: **yes|no**, yes para eliminar palabras duplicadas, no para mantener la lista
+
+## Actividad práctica de Pull Requests
+
+Esta modificación forma parte de la actividad
+de la asignatura de DevOps de UNIR.
+
+Autor: Ubaldo Duarte.
+
+Objetivo: aplicar el flujo de trabajo de GitHub
+mediante Fork, ramas, commits y Pull Requests.
