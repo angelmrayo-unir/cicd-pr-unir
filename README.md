@@ -1,6 +1,6 @@
 # Repo para EIEC - DevOps - UNIR cambiado
 
-Este repositorio nos servirá para demostrar el uso de Git en la asignatura de EIEC y muchas cosas mas.
+Este repositorio nos servirá para demostrar el uso de Git en la asignatura de EIEC y muchas cosas mas, por ejemplo  flujos de trabajo colaborativos mediante Fork y pull request.
 
 ---
 
@@ -8,6 +8,7 @@ Los comandos del Makefile funcionarán en Linux y MacOS. En caso de usar Windows
 
 ## Ejecución
 
-python3 main.py <filename> <dup>
+python3 main.py <filename> <dup> [order]
   filename: **ruta** al fichero que contiene la lista de palabras, una por línea
   dup: **yes|no**, yes para eliminar palabras duplicadas, no para mantener la lista
+  order (opcional): asc|desc, asc para orden alfabético ascendente (valor por defecto) o desc para orden descendente
