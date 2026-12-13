@@ -1,0 +1,11 @@
+Actividad: Caso práctico Pull Requests en GitHub
+
+Desarrollador: Samuel González-Aguirre
+
+Objetivo:
+Demostrar el uso de Fork, Branch, Commit,
+Push y Pull Request mediante GitHub.
+
+Descripción:
+Este archivo se agrega como contribución
+al repositorio original de la actividad DevOps.
