@@ -1,0 +1,9 @@
+manzana
+platano
+kiwi
+manzana
+uva
+naranja
+kiwi
+fresa
+uva
