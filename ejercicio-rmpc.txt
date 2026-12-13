@@ -1,0 +1,8 @@
+Actividad individual: Flujo de trabajo con GitHub - Rosa María Peguero Ceja
+
+Universidad Internacional de La Rioja (UNIR).
+
+Objetivo:
+Comprender el funcionamiento de los repositorios Git mediante la creación de un fork, la clonación del repositorio, la creación de una rama independiente, la realización de un commit y la generación de una pull request.
+
+Este archivo se ha añadido como parte de la actividad práctica de colaboración en GitHub.
