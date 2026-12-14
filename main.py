@@ -21,6 +21,12 @@ def remove_duplicates_from_list(items):
     return list(set(items))
 
 
+def read_words(file_path):
+    """Lee las palabras de un fichero, una por línea, e ignora las líneas vacías."""
+    with open(file_path, "r", encoding="utf-8") as file:
+        return [line.strip() for line in file if line.strip()]
+
+
 if __name__ == "__main__":
     filename = DEFAULT_FILENAME
     remove_duplicates = DEFAULT_DUPLICATES
@@ -35,10 +41,7 @@ if __name__ == "__main__":
     print(f"Se leerán las palabras del fichero {filename}")
     file_path = os.path.join(".", filename)
     if os.path.isfile(file_path):
-        word_list = []
-        with open(file_path, "r") as file:
-            for line in file:
-                word_list.append(line.strip())
+        word_list = read_words(file_path)
     else:
         print(f"El fichero {filename} no existe")
         word_list = ["ravenclaw", "gryffindor", "slytherin", "hufflepuff"]
