@@ -1,0 +1,61 @@
+services:
+  mysql-db:
+    image: mysql:8.0
+    container_name: mysql_tienda
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: tienda_db
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    restart: unless-stopped
+
+  node-frontend:
+    image: jfac/unir:node
+    build: ./node-app
+    ports:
+      - "3000:3000"
+    environment:
+      PYTHON_HOST: http://python-service:8080
+      PORT: "3000"
+    depends_on:
+      - python-service
+    restart: unless-stopped
+
+  python-service:
+    image: jfac/unir:python
+    build: ./python-app
+    environment:
+      CSHARP_HOST: csharp-service
+      JAVA_HOST: java-service
+    depends_on:
+      - java-service
+      - csharp-service
+    restart: unless-stopped
+
+  java-service:
+    image: jfac/unir:java
+    build: ./java-app
+    environment:
+      DB_HOST: mysql-db
+      DB_USER: root
+      DB_PASS: root
+      DB_NAME: tienda_db
+    depends_on:
+      mysql-db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  csharp-service:
+    image: jfac/unir:csharp
+    build: ./csharp-app
+    restart: unless-stopped
+
+volumes:
+  db_data:
