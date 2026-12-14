@@ -6,6 +6,11 @@ Este repositorio nos servirá para demostrar el uso de Git en la asignatura de E
 
 Los comandos del Makefile funcionarán en Linux y MacOS. En caso de usar Windows, necesitarás adaptarlos o ejecutarlos en una máquina virtual Linux.
 
+## Contribución - Actividad de Maestría
+
+Este cambio se realiza como parte de la práctica de
+Integración y Entrega Continua utilizando GitHub Forks y Pull Requests.
+
 ## Ejecución
 
 python3 main.py <filename> <dup>
