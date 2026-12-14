@@ -48,4 +48,4 @@ if __name__ == "__main__":
 
     print(sort_list(word_list))
     
-    #aMODIFICACION PAR AEL EJERCICIO,ALUMNO: GONZÁLEZ CRUZ JORGE ALBERTO
+    #aMODIFICACION PAR AEL EJERCICIO,ALUMNO: GCJA
