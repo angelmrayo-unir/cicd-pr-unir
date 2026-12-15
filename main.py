@@ -24,6 +24,13 @@ def remove_duplicates_from_list(items):
 if __name__ == "__main__":
     filename = DEFAULT_FILENAME
     remove_duplicates = DEFAULT_DUPLICATES
+    
+    """
+    Este archivo fue modificado por URSULA SAMANTHA MORALES RODRIGUEZ para el curso de Python de UNIR.
+    """
+    
+    print("ARCHIVO MODIFICADO POR URSULA SAMANTHA MORALES RODRIGUEZ PARA EL CURSO DE PYTHON DE UNIR")
+    
     if len(sys.argv) == 3:
         filename = sys.argv[1]
         remove_duplicates = sys.argv[2].lower() == "yes"
