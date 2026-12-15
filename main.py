@@ -26,7 +26,12 @@ if __name__ == "__main__":
     remove_duplicates = DEFAULT_DUPLICATES
     if len(sys.argv) == 3:
         filename = sys.argv[1]
-        remove_duplicates = sys.argv[2].lower() == "yes"
+        duplicates_option = sys.argv[2].lower()
+        if duplicates_option not in ("yes", "no"):
+            print("Error: el segundo argumento debe ser 'yes' o 'no'.", file=sys.stderr)
+            sys.exit(1)
+
+        remove_duplicates = duplicates_option == "yes"
     else:
         print("Se debe indicar el fichero como primer argumento")
         print("El segundo argumento indica si se quieren eliminar duplicados")
