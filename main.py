@@ -36,9 +36,11 @@ if __name__ == "__main__":
     file_path = os.path.join(".", filename)
     if os.path.isfile(file_path):
         word_list = []
-        with open(file_path, "r") as file:
+        with open(file_path, "r", encoding="utf-8") as file:
             for line in file:
-                word_list.append(line.strip())
+                word = line.strip()
+                if word:
+                    word_list.append(word)
     else:
         print(f"El fichero {filename} no existe")
         word_list = ["ravenclaw", "gryffindor", "slytherin", "hufflepuff"]
