@@ -1,0 +1,13 @@
+pipeline
+git
+docker
+integracion
+rama
+commit
+entrega
+git
+fork
+pipeline
+despliegue
+merge
+docker
