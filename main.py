@@ -8,6 +8,7 @@ import sys
 
 DEFAULT_FILENAME = "words.txt"
 DEFAULT_DUPLICATES = False
+DEFAULT_ORDER = "asc"
 
 
 def sort_list(items, ascending=True):
@@ -21,15 +22,33 @@ def remove_duplicates_from_list(items):
     return list(set(items))
 
 
+def is_ascending(order):
+    order = order.lower()
+    if order not in ("asc", "desc"):
+        raise ValueError(f"Orden no válido: {order}. Use asc o desc")
+
+    return order == "asc"
+
+
 if __name__ == "__main__":
     filename = DEFAULT_FILENAME
     remove_duplicates = DEFAULT_DUPLICATES
-    if len(sys.argv) == 3:
+    order = DEFAULT_ORDER
+    if len(sys.argv) in (3, 4):
         filename = sys.argv[1]
         remove_duplicates = sys.argv[2].lower() == "yes"
+        if len(sys.argv) == 4:
+            order = sys.argv[3]
     else:
         print("Se debe indicar el fichero como primer argumento")
         print("El segundo argumento indica si se quieren eliminar duplicados")
+        print("El tercer argumento (opcional) indica el orden: asc o desc")
+        sys.exit(1)
+
+    try:
+        ascending = is_ascending(order)
+    except ValueError as error:
+        print(error)
         sys.exit(1)
 
     print(f"Se leerán las palabras del fichero {filename}")
@@ -46,4 +65,4 @@ if __name__ == "__main__":
     if remove_duplicates:
         word_list = remove_duplicates_from_list(word_list)
 
-    print(sort_list(word_list))
+    print(sort_list(word_list, ascending))
