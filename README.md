@@ -1,6 +1,13 @@
-# Repo para EIEC - DevOps - UNIR cambiado
+# Repo para EIEC - DevOps - UNIR LUIS ANGEL ZAPATA RIOS
 
 Este repositorio nos servirá para demostrar el uso de Git en la asignatura de EIEC y muchas cosas mas.
+
+## Datos de la actividad
+
+README modificado por **LUIS ANGEL ZAPATA RIOS** para la siguiente actividad:
+
+- **Actividad:** Caso práctico *pull requests* en GitHub.
+- **Materia:** Entornos de Integración y Entrega Continua.
 
 ---
 
